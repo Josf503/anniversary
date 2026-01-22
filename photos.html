@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Our Memories</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      overflow-x: hidden;
+
+      /* Base background */
+      background:
+        radial-gradient(circle at top left, rgba(255,182,193,0.45), transparent 40%),
+        radial-gradient(circle at bottom right, rgba(255,228,225,0.55), transparent 40%),
+        linear-gradient(135deg, #fff0f5, #ffe4e1);
+    }
+
+    /* Floating background shapes */
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Hearts */
+    body::before {
+      background-image:
+        radial-gradient(circle, rgba(214,51,108,0.15) 6px, transparent 7px),
+        radial-gradient(circle, rgba(255,105,180,0.15) 8px, transparent 9px),
+        radial-gradient(circle, rgba(214,51,108,0.12) 5px, transparent 6px);
+      background-size: 120px 120px, 180px 180px, 150px 150px;
+      background-position: 20px 30px, 100px 200px, 250px 400px;
+    }
+
+    /* Soft circles */
+    body::after {
+      background-image:
+        radial-gradient(circle, rgba(255,182,193,0.25) 20px, transparent 21px),
+        radial-gradient(circle, rgba(255,228,225,0.3) 30px, transparent 31px);
+      background-size: 300px 300px, 400px 400px;
+      background-position: 50px 100px, 200px 350px;
+    }
+
+    h1 {
+      color: #d6336c;
+      margin: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Gallery layout */
+    .gallery {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 40px;
+      padding-bottom: 30px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Photo frame */
+    .photo-card {
+      width: 320px;
+      height: 420px;
+      background: white;
+      border-radius: 20px;
+      padding: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .photo-card img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 12px;
+    }
+
+    a {
+      display: inline-block;
+      margin: 20px;
+      text-decoration: none;
+      color: white;
+      background: #d6336c;
+      padding: 10px 20px;
+      border-radius: 20px;
+      position: relative;
+      z-index: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Our Beautiful Memories 💕</h1>
+
+  <div class="gallery">
+
+    <div class="photo-card">
+      <img src="images/photo.png" alt="Memory 1">
+    </div>
+
+    <div class="photo-card">
+      <img src="images/photo2.JPG" alt="Memory 2">
+    </div>
+
+    <div class="photo-card">
+      <img src="images/photo4.JPG" alt="Memory 3">
+    </div>
+
+    <div class="photo-card">
+      <img src="images/photo3.JPG" alt="Memory 4">
+    </div>
+
+    <div class="photo-card">
+      <img src="images/photo5.JPG" alt="Memory 5">
+    </div>
+
+  </div>
+
+  <a href="anniversary.html">⬅ Back</a>
+
+</body>
+</html>

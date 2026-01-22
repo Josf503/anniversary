@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>25th Wedding Anniversary</title>
+  <style>
+    body {
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: "Comic Sans MS", cursive;
+      overflow: hidden;
+
+      /* Base background */
+      background:
+        radial-gradient(circle at top left, rgba(255,182,193,0.45), transparent 40%),
+        radial-gradient(circle at bottom right, rgba(255,228,225,0.55), transparent 40%),
+        linear-gradient(135deg, #fff0f5, #ffe4e1);
+    }
+
+    /* Floating background shapes */
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Hearts */
+    body::before {
+      background-image:
+        radial-gradient(circle, rgba(214,51,108,0.18) 6px, transparent 7px),
+        radial-gradient(circle, rgba(255,105,180,0.15) 8px, transparent 9px),
+        radial-gradient(circle, rgba(214,51,108,0.12) 5px, transparent 6px);
+      background-size: 120px 120px, 180px 180px, 150px 150px;
+      background-position: 30px 40px, 160px 220px, 280px 420px;
+    }
+
+    /* Soft circles */
+    body::after {
+      background-image:
+        radial-gradient(circle, rgba(255,182,193,0.25) 20px, transparent 21px),
+        radial-gradient(circle, rgba(255,228,225,0.3) 30px, transparent 31px);
+      background-size: 300px 300px, 400px 400px;
+      background-position: 60px 120px, 240px 360px;
+    }
+
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 25px;
+      text-align: center;
+      box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+      position: relative;
+      z-index: 1;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      font-size: 16px;
+      border: none;
+      border-radius: 20px;
+      background: #d6336c;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #b82a5b;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Happy 25th Wedding Anniversary<br>Acha & Amma 💍</h1>
+    <p>25 Years of Love & Togetherness ❤️</p>
+
+    <button onclick="goToPhotos()">See Our Memories 📸</button>
+  </div>
+
+  <script>
+    function goToPhotos() {
+      window.location.href = "photos.html";
+    }
+  </script>
+
+</body>
+</html>
